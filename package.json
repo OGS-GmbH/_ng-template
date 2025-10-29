@@ -1,16 +1,16 @@
 {
-	"name": "",
+	"name": "{{PROJECT_NAME}}",
 	"version": "1.0.0",
 	"description": "",
 	"keywords": [],
-	"homepage": "https://github.com/OGS-GmbH/...?tab=readme-ov-file",
-	"bugs": "https://github.com/OGS-GmbH/.../issues",
+	"homepage": "https://github.com/OGS-GmbH/{{PROJECT_NAME}}?tab=readme-ov-file",
+	"bugs": "https://github.com/OGS-GmbH/{{PROJECT_NAME}}/issues",
 	"license": "MIT",
 	"author": "OGS GmbH",
 	"contributors": [],
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/OGS-GmbH/..."
+		"url": "https://github.com/OGS-GmbH/{{PROJECT_NAME}}"
 	},
 	"scripts": {
 		"ci:build:main:production": "ng build --configuration production",
