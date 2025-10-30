@@ -7,6 +7,7 @@ on:
 permissions:
   id-token: write
   contents: write
+  pages: write
   pull-requests: write
 
 jobs:
@@ -21,5 +22,6 @@ jobs:
       release_please_manifest_file: ".release-please/main-manifest.json"
       release_please_target_branch: "main"
   call-doc-deploy:
-    needs: call-npm-package-deploy
-    uses: OGS-GmbH/reusable-github-actions/.github/workflows/doc-publish.yml@feat/doc-publish
+    uses: OGS-GmbH/reusable-github-actions/.github/workflows/doc-publish.yml@main
+    secrets:
+      GH_DEPLOY_TOKEN: ${{ secrets.GH_DEPLOY_TOKEN }}
