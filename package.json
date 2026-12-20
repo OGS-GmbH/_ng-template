@@ -20,7 +20,7 @@
 		"prepare": "husky"
 	},
 	"devDependencies": {
-		"@angular-devkit/build-angular": "^18.2.1",
+		"@angular-devkit/build-angular": "^22.0.0",
 		"@angular/cli": "^18.2.1",
 		"@angular/compiler-cli": "^18.2.1",
 		"ng-packagr": "^18.2.1",
